@@ -31,8 +31,6 @@ SentinelDesk e SOCMax são de código fechado; a demonstração é ao vivo, por 
 
 Aberto a vagas, projetos como PJ e consultoria em Wazuh, engenharia de detecção e resposta a incidentes. Regras, demonstração dos projetos e currículo completo eu envio por mensagem.
 
-| | |
-|---|---|
-| **LinkedIn** | [linkedin.com/in/ricardo-guedes-de-barros-580088103](https://www.linkedin.com/in/ricardo-guedes-de-barros-580088103) |
-| **WhatsApp** | [(11) 92741-6328](https://wa.me/5511927416328) |
-| **Portfólio** | [cybersolution.bizbot.ia.br](https://cybersolution.bizbot.ia.br) |
+**LinkedIn** &nbsp; [linkedin.com/in/ricardo-guedes-de-barros-580088103](https://www.linkedin.com/in/ricardo-guedes-de-barros-580088103)<br>
+**WhatsApp** &nbsp; [(11) 92741-6328](https://wa.me/5511927416328)<br>
+**Portfólio** &nbsp; [cybersolution.bizbot.ia.br](https://cybersolution.bizbot.ia.br)
