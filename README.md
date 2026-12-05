@@ -24,3 +24,15 @@ SentinelDesk e SOCMax são de código fechado; a demonstração é ao vivo, por 
 **Conformidade** &nbsp; PCI-DSS · LGPD · ISO 27001 · NIST · CIS Controls
 
 **Certificações** &nbsp; ITIL v3 Foundation · CompTIA Security+ SY0-701 em preparação
+
+---
+
+### Contato
+
+Aberto a vagas, projetos como PJ e consultoria em Wazuh, engenharia de detecção e resposta a incidentes. Regras, demonstração dos projetos e currículo completo eu envio por mensagem.
+
+| | |
+|---|---|
+| **LinkedIn** | [linkedin.com/in/ricardo-guedes-de-barros-580088103](https://www.linkedin.com/in/ricardo-guedes-de-barros-580088103) |
+| **WhatsApp** | [(11) 92741-6328](https://wa.me/5511927416328) |
+| **Portfólio** | [cybersolution.bizbot.ia.br](https://cybersolution.bizbot.ia.br) |
